@@ -1,0 +1,519 @@
+{
+  "metadata": {
+    "title": "MLRITM CSE (AI & ML) Knowledge Base",
+    "language": "en",
+    "purpose": "Student-friendly factual Q&A sourced from the MLRITM CSE (AI & ML) website.",
+    "source_homepage": "https://mlritm.ac.in/computer-science-and-engineering-%28AI%20%26%20ML%29",
+    "grounding_rule": "Use the facts and source links below; do not infer missing details. Clearly distinguish campus-wide placement figures from department-specific information.",
+    "disclaimer": "Informational guidance only. Confirm current details and special cases with the college or relevant institute office."
+  },
+  "department": {
+    "name": "Computer Science and Engineering (AI & ML)",
+    "institute": "Marri Laxman Reddy Institute of Technology and Management (MLRITM)",
+    "established": 2020,
+    "initial_btech_intake": 60,
+    "later_intake": 180,
+    "later_intake_year": null,
+    "affiliation": "Jawaharlal Nehru Technological University Hyderabad (JNTUH)",
+    "reported_pass_percentage": "Approximately 80%",
+    "reported_highest_package": "Up to ₹9 LPA",
+    "recruiters_mentioned_on_department_page": ["Virtusa", "Wipro"],
+    "centers_of_excellence": [
+      "AR/VR Lab",
+      "Intel Unnati Lab",
+      "AI SPRY industry-supported Lab"
+    ],
+    "claims_note": "The department homepage gives an approximate pass percentage and package ceiling but does not state the cohort or year for those figures."
+  },
+  "contacts": {
+    "department": {
+      "name": "Dr. B. Ravi Prasad",
+      "designation": "Dean Academics & HOD-CSE (AI & ML), as listed in the Institute Phone Directory",
+      "email": "hodcsm@mlritm.ac.in",
+      "phone": "9849356732",
+      "source": "https://mlritm.ac.in/Phone_Directory"
+    },
+    "department_head_listing_discrepancy": {
+      "note": "The faculty directory separately labels Dr. MD Parves as Assistant Professor & Head. The two institute pages conflict, so confirm the current department head with MLRITM.",
+      "faculty_listing_source": "https://mlritm.ac.in/faculty-profile/cse-ai-ml",
+      "phone_directory_source": "https://mlritm.ac.in/Phone_Directory"
+    },
+    "institute": {
+      "email": "info@mlritm.ac.in",
+      "address": "Dundigal, Medchal–Malkajgiri, Hyderabad, Telangana 500043",
+      "source": "https://mlritm.ac.in/"
+    }
+  },
+  "faculty_profiles": {
+    "listing_source": "https://mlritm.ac.in/faculty-profile/cse-ai-ml",
+    "listing_status": 200,
+    "note": "The listing exposes names and designations. Twelve individual profile URLs returned HTTP 500 and thirteen returned HTTP 200 in the latest check; use the listing as the reliable source for this roster. The listing names Dr. MD Parves as Assistant Professor & Head, while the Phone Directory names Dr. B. Ravi Prasad as Dean Academics & HOD; confirm the current head with the institute.",
+    "individual_profiles_returning_http_500": [
+      "https://mlritm.ac.in/node/623",
+      "https://mlritm.ac.in/node/621",
+      "https://mlritm.ac.in/node/622",
+      "https://mlritm.ac.in/node/625",
+      "https://mlritm.ac.in/node/640",
+      "https://mlritm.ac.in/node/642",
+      "https://mlritm.ac.in/node/644",
+      "https://mlritm.ac.in/node/670",
+      "https://mlritm.ac.in/node/691",
+      "https://mlritm.ac.in/node/739",
+      "https://mlritm.ac.in/node/744",
+      "https://mlritm.ac.in/node/620"
+    ],
+    "members": [
+      {"name": "Dr. MD Parves", "designation": "Assistant Professor & Head", "profile": "https://mlritm.ac.in/node/623"},
+      {"name": "Mrs. Asma Sultana", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/621"},
+      {"name": "Mr. M Parusha Ramudu", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/622"},
+      {"name": "Mrs. Ch. Tejaswi", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/429"},
+      {"name": "Mr. K Babu", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/437"},
+      {"name": "Mrs. A Durgabhavani", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/625"},
+      {"name": "Mr. J Srikanth", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/438"},
+      {"name": "Mr. K Venkata Krishna", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/640"},
+      {"name": "Mrs. K Swapna", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/439"},
+      {"name": "Mrs. SK Karimunisa", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/642"},
+      {"name": "Mr. G Mahendra Swaroop", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/440"},
+      {"name": "Mrs. K Anusha", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/644"},
+      {"name": "Mr. R Mallikarjuna", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/441"},
+      {"name": "Ms. K Sandhya", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/670"},
+      {"name": "Mrs. B Swapna", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/443"},
+      {"name": "Mrs. B Niveditha", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/691"},
+      {"name": "Mrs. G Asha Bhavani", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/444"},
+      {"name": "Mrs. CH Sravani", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/739"},
+      {"name": "Mrs. Rashmi Shivanadhuni", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/445"},
+      {"name": "Dr. M Sunita", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/744"},
+      {"name": "Mr. B Narasimha Rao", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/446"},
+      {"name": "Mr. N Srinivas", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/448"},
+      {"name": "Mrs. S Keerthi", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/450"},
+      {"name": "Mr. K Pranay Kumar", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/605"},
+      {"name": "Mrs. A Mounika", "designation": "Assistant Professor", "profile": "https://mlritm.ac.in/node/620"}
+    ]
+  },
+  "program": {
+    "laboratories": [
+      "NodeJS/ReactJS/Django Full Stack Lab",
+      "AR/VR Lab",
+      "Operating Systems Lab",
+      "Software Engineering Lab",
+      "DBMS Lab",
+      "DevOps Lab",
+      "Machine Learning Lab"
+    ],
+    "honors_and_minor": [
+      {
+        "name": "B.Tech Honors in Artificial Intelligence (AI)",
+        "document": "https://mlritm.ac.in/themes/custom/mlritm/includes/Honor%20AI.pdf"
+      },
+      {
+        "name": "Minor in Quantum Computing",
+        "document": "https://mlritm.ac.in/themes/custom/mlritm/includes/minor%20quantum%20computing.pdf"
+      }
+    ],
+    "centers_of_excellence": [
+      {
+        "name": "AR/VR Lab",
+        "source": "https://mlritm.ac.in/cse-aiml-research-facilities"
+      },
+      {
+        "name": "Intel Unnati Lab",
+        "source": "https://mlritm.ac.in/cse-aiml-research-facilities"
+      },
+      {
+        "name": "AI SPRY industry-supported Lab",
+        "source": "https://mlritm.ac.in/cse-aiml-research-facilities"
+      },
+      {
+        "name": "Artificial Intelligence & Generative Technologies",
+        "source": "https://mlritm.ac.in/aiml_coe"
+      }
+    ],
+    "unique_initiatives": [
+      "Intel Unnati provides access to GPU clusters and OpenVINO-related learning and certifications.",
+      "The department page describes learning or industry initiatives involving TASK, Cisco NetAcad, AWS, ServiceNow/UiPath, Salesforce, and MongoDB.",
+      "A Fusion VR/ARK Infosolutions partnership is described for immersive technology."
+    ],
+    "summer_internship": {
+      "duration": "2–4 weeks",
+      "fee": "₹499",
+      "spoc": "Mr. K. Srikanth",
+      "email": "summerinternships@mlritm.ac.in",
+      "source": "https://mlritm.ac.in/aiml_summer_internship"
+    }
+  },
+  "page_summaries": [
+    {
+      "page": "Vision & Mission",
+      "source": "https://mlritm.ac.in/aiml-vision-and-mission",
+      "vision": "Nurture globally competent AI and ML professionals through education, research, and innovation, developing sustainable and impactful solutions for society.",
+      "mission": [
+        "Provide a learning environment that builds AI/ML knowledge and practical skills, innovation, leadership, and lifelong learning.",
+        "Advance AI and ML through research, industry collaboration, and community engagement to address real-world challenges.",
+        "Develop competent and ethical AI professionals who contribute to technology while addressing societal and environmental challenges.",
+        "Foster research through industry and academic partnerships, entrepreneurship, and community-centered technology."
+      ]
+    },
+    {
+      "page": "History",
+      "source": "https://mlritm.ac.in/aiml-history-of-the-department",
+      "summary": "The department began in 2020 with 60 B.Tech students and later expanded to an intake of 180. The page attributes its growth to demand for intelligent automation and data-driven skills, JNTUH affiliation, experiential learning, and specialized facilities including AR/VR, Intel Unnati, and AI SPRY."
+    },
+    {
+      "page": "Unique @ CSE (AI & ML)",
+      "source": "https://mlritm.ac.in/cse-aiml-unique",
+      "summary": "The page describes industry and skills partnerships rather than a separate degree structure. It mentions Intel Unnati GPU clusters, OpenVINO learning/certification, TASK, Cisco NetAcad, AWS, ServiceNow/UiPath, Salesforce, MongoDB, and Fusion VR/ARK Infosolutions."
+    },
+    {
+      "page": "Honors and Minor",
+      "source": "https://mlritm.ac.in/cse-aiml-honors-and-minor",
+      "summary": "The department offers B.Tech Honors in AI and a Minor in Quantum Computing, described as aligned with AICTE guidelines. The Honors page highlights advanced AI areas such as Deep Learning and Reinforcement Learning. Separate program PDFs are linked."
+    },
+    {
+      "page": "Research Facilities",
+      "source": "https://mlritm.ac.in/cse-aiml-research-facilities",
+      "summary": "Research facilities support AI, AR/VR, IoT, and data analytics. The AR/VR facility describes Unity, Unreal Engine, and ARCore/ARKit, with applications including virtual prototyping, industrial simulation, education, training, mixed-reality interaction, and spatial computing. Intel Unnati and AI SPRY are also identified as industry-linked facilities."
+    },
+    {
+      "page": "Laboratories",
+      "source": "https://mlritm.ac.in/csm-laboratories",
+      "summary": "The page describes practical, project-oriented labs. The full-stack lab covers frontend/backend development, databases, REST APIs, authentication, and deployment using technologies including HTML/CSS/JavaScript, Bootstrap, React, Node.js, Express, Servlets, MySQL, and Oracle. Manuals and equipment PDFs are linked for several labs."
+    },
+    {
+      "page": "Educational Objectives & Outcomes",
+      "source": "https://mlritm.ac.in/aiml_btech_educational_bjectives_outcomes",
+      "summary": "Lists four PEOs: professional competence; innovation and research orientation; leadership and lifelong learning; and entrepreneurship and community engagement. It also lists program outcomes covering engineering knowledge, problem analysis, design, investigation, tool use, societal/environmental responsibility, ethics, teamwork, communication, and project management/finance."
+    },
+    {
+      "page": "OBE Process Manual",
+      "source": "https://mlritm.ac.in/csm_aiml_btech_obe_process_manual",
+      "summary": "Explains Outcome Based Education and links manuals for MLRS-BT25, MLRS-R24, MLRS-R22, and MLRS-R20."
+    },
+    {
+      "page": "Roll of Honour",
+      "source": "https://mlritm.ac.in/aiml-roll-of-honour",
+      "summary": "Lists overall academic toppers for the 2021–2025 and 2020–2024 autonomous batches. Individual student and CGPA details are in the roll_of_honour field."
+    },
+    {
+      "page": "Magazine & Newsletter",
+      "source": "https://mlritm.ac.in/aiml-magazines-newsletters",
+      "summary": "Lists department magazine/newsletter entries for 2025–2026, 2024–2025, 2023–2024, and 2022–2023."
+    },
+    {
+      "page": "Faculty Profiles",
+      "source": "https://mlritm.ac.in/faculty-profile/cse-ai-ml",
+      "summary": "The faculty listing page loads and shows faculty names and designations in a rendered view. Open the linked individual profiles for full faculty biographies."
+    },
+    {
+      "page": "Center of Excellence",
+      "source": "https://mlritm.ac.in/aiml_coe",
+      "summary": "The Artificial Intelligence & Generative Technologies CoE page states a focus on ethical, reliable, scalable AI; generative AI for creativity, automation, and personalization; responsible AI, transparency, fairness, and data privacy; and research in ML, Deep Learning, NLP, and Computer Vision."
+    },
+    {
+      "page": "Departmental governance, assessment, events, and student guidance",
+      "source_pages": [
+        "https://mlritm.ac.in/cse-aiml-comprehensive-assessment-tool",
+        "https://mlritm.ac.in/cse-aiml-course-expert-team",
+        "https://mlritm.ac.in/cse-aiml-board-of-studies",
+        "https://mlritm.ac.in/aiml-departmental-advisory-board",
+        "https://mlritm.ac.in/aiml-paqic",
+        "https://mlritm.ac.in/cse-aiml-departmental-committees",
+        "https://mlritm.ac.in/cml-departmental-events",
+        "https://mlritm.ac.in/aiml-follow-the-path-to-success",
+        "https://mlritm.ac.in/cse-aiml-recognized-research-supervisors"
+      ],
+      "summary": "These accessible pages cover assessment, course experts, academic and advisory boards, quality improvement, committees, events, student guidance, and recognized research supervisors. Their source links are retained for topic-specific detail."
+    }
+  ],
+  "educational_objectives": [
+    {
+      "id": "PEO 1",
+      "title": "Professional Competence",
+      "description": "Use strong theoretical and practical AI/ML knowledge to solve real-world problems, pursue higher studies, or build a professional career."
+    },
+    {
+      "id": "PEO 2",
+      "title": "Innovation and Research Orientation",
+      "description": "Engage in innovation and research and contribute to AI/ML through industry and academic collaboration."
+    },
+    {
+      "id": "PEO 3",
+      "title": "Leadership and Lifelong Learning",
+      "description": "Show leadership, communication, and teamwork, and keep learning as technology changes."
+    },
+    {
+      "id": "PEO 4",
+      "title": "Entrepreneurial and Community Engagement",
+      "description": "Apply entrepreneurship and civic responsibility to create AI solutions benefiting communities."
+    }
+  ],
+  "syllabus_catalog": [
+    {
+      "regulation": "BT25",
+      "url": "https://mlritm.ac.in/csm-bt25-subject-wise-syllabus",
+      "landing_page_status": 200,
+      "available_listing": "The landing page lists semester I–IV subjects. Subjects include Mathematics and Calculus, Engineering Physics/Chemistry, English, Electronic Devices and Circuits, Programming for Problem Solving, Java, Data Structures, Computer Organization, Software Engineering, DBMS, Discrete Mathematics, Operating Systems, Algorithms, Computer Networks, Machine Learning, labs, and Innovation and Entrepreneurship."
+    },
+    {
+      "regulation": "R24",
+      "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r24",
+      "landing_page_status": 200,
+      "available_listing": "The page lists semester-wise courses including C/C++, Python, Data Structures, Operating Systems, DBMS, Algorithms, Java, Artificial Intelligence, Machine Learning, Computer Networks, Data Mining, Soft Computing, Deep Learning, and electives."
+    },
+    {
+      "regulation": "R22",
+      "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r22",
+      "landing_page_status": 200,
+      "available_listing": "The page lists semester-wise courses including Programming for Problem Solving, Data Structures, Software Engineering, Operating Systems, Python, DBMS, Artificial Intelligence, Machine Learning, Soft Computing, Deep Learning, and electives."
+    },
+    {
+      "regulation": "R20",
+      "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r20",
+      "landing_page_status": 200,
+      "available_listing": "The page lists semester-wise courses including Engineering Mathematics, Data Structures, Python, Discrete Mathematics, Operating Systems, DBMS, Algorithms, Java, Computer Vision, Machine Learning, and labs."
+    }
+  ],
+  "roll_of_honour": [
+    {
+      "cohort": "2021–2025",
+      "student": "D. Sreeya",
+      "cgpa": 9.3
+    },
+    {
+      "cohort": "2020–2024",
+      "student": "N. Vasanth",
+      "cgpa": 9.1
+    }
+  ],
+  "placements": {
+    "attribution": "Campus-wide institute placement ticker; not department-specific.",
+    "source": "https://mlritm.ac.in/",
+    "caveat": "The recruiter counts below are displayed on the institute-wide ticker. Do not describe them as CSE (AI & ML)-only placements.",
+    "2025": [
+      {"recruiter": "5 Data Products", "count": 2},
+      {"recruiter": "Accelerize360", "count": 1},
+      {"recruiter": "Accenture", "count": 5},
+      {"recruiter": "Amazon", "count": 1},
+      {"recruiter": "Aptroid Consulting (India)", "count": 1},
+      {"recruiter": "Aravinda Technologies", "count": 6},
+      {"recruiter": "Arium Data Solutions", "count": 33},
+      {"recruiter": "Big Works", "count": 1},
+      {"recruiter": "Brolly Software Solutions", "count": 25},
+      {"recruiter": "CADSYS", "count": 15},
+      {"recruiter": "Cognizant", "count": 14},
+      {"recruiter": "Cretegate International", "count": 20},
+      {"recruiter": "Data Analytic Lab (WYBBLE.AI)", "count": 22},
+      {"recruiter": "Digi Icon", "count": 23},
+      {"recruiter": "Digitide Solutions", "count": 15},
+      {"recruiter": "Eidiko", "count": 4},
+      {"recruiter": "Esmob Technologies", "count": 18},
+      {"recruiter": "Genpact", "count": 3},
+      {"recruiter": "Global Logic", "count": 31},
+      {"recruiter": "Global Quest", "count": 7},
+      {"recruiter": "HCL", "count": 3},
+      {"recruiter": "Infosys", "count": 16},
+      {"recruiter": "Inovalon", "count": 2},
+      {"recruiter": "JHR Solutions", "count": 17},
+      {"recruiter": "Lejara Global IT Solutions", "count": 14},
+      {"recruiter": "Lumbini Construction India", "count": 1},
+      {"recruiter": "Lumen", "count": 2},
+      {"recruiter": "Lyfe & Legacy", "count": 24},
+      {"recruiter": "Mainavi Global Solutions", "count": 28},
+      {"recruiter": "Niltech Edu", "count": 10},
+      {"recruiter": "Omega Health Care Technologies", "count": 11},
+      {"recruiter": "Path Creators", "count": 39},
+      {"recruiter": "PixelIQ Innovations", "count": 26},
+      {"recruiter": "Q Techsolutions", "count": 26},
+      {"recruiter": "Sansirf Communications", "count": 14},
+      {"recruiter": "SLK", "count": 9},
+      {"recruiter": "Sri Vaikunta Technologies", "count": 43},
+      {"recruiter": "Stellar Innovation", "count": 13},
+      {"recruiter": "Tech Mahindra", "count": 17},
+      {"recruiter": "ULS Technologies", "count": 34},
+      {"recruiter": "UST", "count": 6},
+      {"recruiter": "Ved AI Tech", "count": 21},
+      {"recruiter": "Vertex", "count": 1},
+      {"recruiter": "Vzure Software Network Solutions", "count": 21},
+      {"recruiter": "ZerocodeHR", "count": 2}
+    ],
+    "2026": [
+      {"recruiter": "Cognizant", "count": 72},
+      {"recruiter": "TVS", "count": 51},
+      {"recruiter": "TCS", "count": 30},
+      {"recruiter": "HCL", "count": 21},
+      {"recruiter": "Zentree Labs", "count": 9},
+      {"recruiter": "Deloitte", "count": 7},
+      {"recruiter": "Movate", "count": 7},
+      {"recruiter": "Intellicrats", "count": 3},
+      {"recruiter": "Acruent IT", "count": 2},
+      {"recruiter": "Aveva", "count": 1},
+      {"recruiter": "Juspay", "count": 1},
+      {"recruiter": "Work4Flow", "count": 1},
+      {"recruiter": "GE Appliances", "count": 1},
+      {"recruiter": "Mehta Hitech", "count": 1},
+      {"recruiter": "Terratern", "count": 1},
+      {"recruiter": "Innovacx", "count": 1},
+      {"recruiter": "Infosys", "count": 27},
+      {"recruiter": "ITC Infotech", "count": 13},
+      {"recruiter": "SLK Software", "count": 4},
+      {"recruiter": "Virtusa", "count": 3},
+      {"recruiter": "AI Health", "count": 1},
+      {"recruiter": "Kode Bloom", "count": 1},
+      {"recruiter": "PARA Innovation", "count": 1},
+      {"recruiter": "KT Semicon", "count": 1},
+      {"recruiter": "Integer Telecom", "count": 9},
+      {"recruiter": "JMAN", "count": 4}
+    ]
+  },
+  "qa_pairs": [
+    {
+      "question": "When was the CSE (AI & ML) department established?",
+      "answer": "It was established in 2020.",
+      "reference": "https://mlritm.ac.in/computer-science-and-engineering-%28AI%20%26%20ML%29"
+    },
+    {
+      "question": "What is the department's intake?",
+      "answer": "The homepage gives an initial intake of 60 students. The history page says it later increased to 180; it does not state when.",
+      "reference": "https://mlritm.ac.in/aiml-history-of-the-department"
+    },
+    {
+      "question": "Which university is the department affiliated with?",
+      "answer": "Jawaharlal Nehru Technological University Hyderabad (JNTUH).",
+      "reference": "https://mlritm.ac.in/computer-science-and-engineering-%28AI%20%26%20ML%29"
+    },
+    {
+      "question": "What pass percentage does the department report?",
+      "answer": "Approximately 80%, as stated on the department homepage.",
+      "reference": "https://mlritm.ac.in/computer-science-and-engineering-%28AI%20%26%20ML%29"
+    },
+    {
+      "question": "What package does the department report?",
+      "answer": "The department homepage reports packages up to ₹9 LPA and mentions Virtusa and Wipro. It does not specify the cohort or year.",
+      "reference": "https://mlritm.ac.in/computer-science-and-engineering-%28AI%20%26%20ML%29"
+    },
+    {
+      "question": "Which Centers of Excellence are listed?",
+      "answer": "AR/VR Lab, Intel Unnati Lab, and the AI SPRY industry-supported Lab. A separate CoE page is titled Artificial Intelligence & Generative Technologies.",
+      "reference": "https://mlritm.ac.in/cse-aiml-research-facilities"
+    },
+    {
+      "question": "Which labs are available?",
+      "answer": "NodeJS/ReactJS/Django Full Stack, AR/VR, Operating Systems, Software Engineering, DBMS, DevOps, and Machine Learning labs.",
+      "reference": "https://mlritm.ac.in/csm-laboratories"
+    },
+    {
+      "question": "What honors and minor options are described?",
+      "answer": "B.Tech Honors in Artificial Intelligence and a Minor in Quantum Computing.",
+      "reference": "https://mlritm.ac.in/cse-aiml-honors-and-minor"
+    },
+    {
+      "question": "Who is the department contact?",
+      "answer": "The institute Phone Directory lists Dr. B. Ravi Prasad, Dean Academics & HOD-CSE (AI & ML): hodcsm@mlritm.ac.in, 9849356732. The faculty directory separately lists Dr. MD Parves as Assistant Professor & Head, so confirm the current department head with MLRITM.",
+      "reference": "https://mlritm.ac.in/Phone_Directory"
+    },
+    {
+      "question": "Where can I find the course syllabus?",
+      "answer": "The department provides landing pages for BT25, R24, R22, and R20. Some BT25 folder links returned 404, and some R24/R22/R20 subject links are placeholders.",
+      "reference": "https://mlritm.ac.in/csm-bt25-subject-wise-syllabus"
+    },
+    {
+      "question": "Are the listed 2025 and 2026 recruiter counts for CSE (AI & ML)?",
+      "answer": "No. They come from the institute-wide placement ticker and are campus-wide; the page does not identify them as department-only counts.",
+      "reference": "https://mlritm.ac.in/"
+    },
+    {
+      "question": "What are the summer internship details?",
+      "answer": "The page describes a 2–4 week internship with a ₹499 fee. It lists Mr. K. Srikanth as SPOC at summerinternships@mlritm.ac.in.",
+      "reference": "https://mlritm.ac.in/aiml_summer_internship"
+    }
+  ],
+  "department_sidebar_pages": [
+    {"label": "Vision & Mission", "url": "https://mlritm.ac.in/aiml-vision-and-mission", "http_status": 200},
+    {"label": "History", "url": "https://mlritm.ac.in/aiml-history-of-the-department", "http_status": 200},
+    {"label": "Unique @ CSE (AI & ML)", "url": "https://mlritm.ac.in/cse-aiml-unique", "http_status": 200},
+    {"label": "Honors and Minor", "url": "https://mlritm.ac.in/cse-aiml-honors-and-minor", "http_status": 200},
+    {"label": "Comprehensive Assessment Tool", "url": "https://mlritm.ac.in/cse-aiml-comprehensive-assessment-tool", "http_status": 200},
+    {"label": "Course Expert Team", "url": "https://mlritm.ac.in/cse-aiml-course-expert-team", "http_status": 200},
+    {"label": "Board of Studies", "url": "https://mlritm.ac.in/cse-aiml-board-of-studies", "http_status": 200},
+    {"label": "Departmental Advisory Board", "url": "https://mlritm.ac.in/aiml-departmental-advisory-board", "http_status": 200},
+    {"label": "Program Assessment and Quality Improvement Committee", "url": "https://mlritm.ac.in/aiml-paqic", "http_status": 200},
+    {"label": "Departmental Committees", "url": "https://mlritm.ac.in/cse-aiml-departmental-committees", "http_status": 200},
+    {"label": "Departmental Events", "url": "https://mlritm.ac.in/cml-departmental-events", "http_status": 200},
+    {"label": "Faculty Profiles", "url": "https://mlritm.ac.in/faculty-profile/cse-ai-ml", "http_status": 200},
+    {"label": "Recognized Research Supervisors", "url": "https://mlritm.ac.in/cse-aiml-recognized-research-supervisors", "http_status": 200},
+    {"label": "Research Facilities", "url": "https://mlritm.ac.in/cse-aiml-research-facilities", "http_status": 200},
+    {"label": "Laboratories", "url": "https://mlritm.ac.in/csm-laboratories", "http_status": 200},
+    {"label": "Roll of Honour", "url": "https://mlritm.ac.in/aiml-roll-of-honour", "http_status": 200},
+    {"label": "Follow the Path to Success", "url": "https://mlritm.ac.in/aiml-follow-the-path-to-success", "http_status": 200},
+    {"label": "Magazine & Newsletter", "url": "https://mlritm.ac.in/aiml-magazines-newsletters", "http_status": 200},
+    {"label": "Center of Excellence", "url": "https://mlritm.ac.in/aiml_coe", "http_status": 200},
+    {"label": "BT25 Subject-wise Syllabus", "url": "https://mlritm.ac.in/csm-bt25-subject-wise-syllabus", "http_status": 200},
+    {"label": "R24 Course Syllabus", "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r24", "http_status": 200},
+    {"label": "R22 Course Syllabus", "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r22", "http_status": 200},
+    {"label": "R20 Course Syllabus", "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r20", "http_status": 200},
+    {"label": "Educational Objectives & Outcomes", "url": "https://mlritm.ac.in/aiml_btech_educational_bjectives_outcomes", "http_status": 200},
+    {"label": "OBE Process Manual", "url": "https://mlritm.ac.in/csm_aiml_btech_obe_process_manual", "http_status": 200}
+  ],
+  "linked_documents_and_availability": [
+    {
+      "label": "BT25 semester-I theory syllabus directory",
+      "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/syllabus/btech/csm/I-Semester/Theory/",
+      "status": 404,
+      "note": "The directory URL tested returned HTTP 404. The BT25 syllabus landing page itself loads."
+    },
+    {
+      "label": "BT25 subject syllabus folders",
+      "url": "https://mlritm.ac.in/csm-bt25-subject-wise-syllabus",
+      "status": "partial",
+      "note": "Subject links point to semester folders; at least one checked folder returns 404."
+    },
+    {
+      "label": "R24/R22/R20 subject syllabus files",
+      "url": "https://mlritm.ac.in/cse-aiml-course-syllabus-r24",
+      "status": "partial",
+      "note": "Several syllabus entries use href=\"#\" placeholders rather than working download links."
+    },
+    {
+      "label": "Honors and Minor PDFs",
+      "urls": [
+        "https://mlritm.ac.in/themes/custom/mlritm/includes/Honor%20AI.pdf",
+        "https://mlritm.ac.in/themes/custom/mlritm/includes/minor%20quantum%20computing.pdf"
+      ],
+      "status": "previously_http_200_current_check_timed_out",
+      "note": "Both direct PDF URLs returned HTTP 200 in the earlier check. A later availability check timed out, so PDF text extraction could not be completed."
+    },
+    {
+      "label": "Laboratory manuals and equipment PDFs",
+      "source": "https://mlritm.ac.in/csm-laboratories",
+      "status": "linked_some_previously_http_200",
+      "note": "The page provides direct PDF links for lab manuals and equipment. Two lab manuals returned HTTP 200 in the earlier check; later checks timed out, so their PDF contents could not be extracted."
+    },
+    {
+      "label": "Faculty profile details",
+      "url": "https://mlritm.ac.in/faculty-profile/cse-ai-ml",
+      "status": 200,
+      "note": "The faculty listing page loads and exposes 25 names/designations. Individual profile pages were checked, but several returned HTTP 500."
+    }
+  ],
+  "laboratory_pdf_links": [
+    {"label": "NodeJS/ReactJS/Django lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/Nodejs-reactjs-django.pdf", "status": "linked_status_unknown"},
+    {"label": "NodeJS lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/Nodejs_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "AR/VR lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/R-24-AR-VR-LAB-MANUAL.pdf", "status": "linked_status_unknown"},
+    {"label": "AR/VR lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/AR_VR_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "R25 Operating Systems lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/R25-OS-LAB-MANNUAL_merged.pdf", "status": "linked_status_unknown"},
+    {"label": "Operating Systems lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/Operatin-Syatems_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "Software Engineering lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/S-E-Lab-Manual.pdf", "status": "linked_status_unknown"},
+    {"label": "Software Engineering lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/Software-Engineering_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "DBMS lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/DBMS-R25-LAB-MANUAL-FINAL.pdf", "status": "linked_status_unknown"},
+    {"label": "DBMS lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/DBMS_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "R24 DevOps lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/R24-Devops-Lab-Manual.pdf", "status": "linked_status_unknown"},
+    {"label": "DevOps lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/DEVOPS_Lab_Equipment.pdf", "status": "linked_status_unknown"},
+    {"label": "R25 Machine Learning lab manual", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/R25-ML-lab-manual.pdf", "status": "linked_status_unknown"},
+    {"label": "Machine Learning lab equipment", "url": "https://mlritm.ac.in/themes/custom/mlritm/includes/lab-docs/aiml/LAB-EQUIPMENTS/MACHINE_LEARNING_Lab_Equipment.pdf", "status": "linked_status_unknown"}
+  ],
+  "other_department_pages": [
+    {"label": "Educational Objectives & Outcomes", "url": "https://mlritm.ac.in/aiml_btech_educational_bjectives_outcomes", "http_status": 200},
+    {"label": "OBE Process Manual", "url": "https://mlritm.ac.in/csm_aiml_btech_obe_process_manual", "http_status": 200},
+    {"label": "Summer Internship", "url": "https://mlritm.ac.in/aiml_summer_internship", "http_status": 200},
+    {"label": "Institute Phone Directory", "url": "https://mlritm.ac.in/Phone_Directory", "http_status": 200}
+  ]
+}
